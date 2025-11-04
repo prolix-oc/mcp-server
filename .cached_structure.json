@@ -1,0 +1,109 @@
+{
+  "files": [
+    {
+      "path": "package.json",
+      "summary": "This JSON object defines the configuration for an npm package named 'mcp-server' with various dependencies and scripts.",
+      "responsibilities": "It outlines the package's metadata, entry points, scripts, and required dependencies for proper functionality."
+    },
+    {
+      "path": "src/commands/dependency.js",
+      "summary": "This code module manages npm dependencies by adding and removing packages using shell commands.",
+      "responsibilities": "It is responsible for executing npm install and uninstall commands in a specified directory and handling the output or errors."
+    },
+    {
+      "path": "src/commands/edit-code.js",
+      "summary": "This code module handles code editing operations with version tracking and syntax validation.",
+      "responsibilities": "It is responsible for parsing code, finding target nodes, applying edits, and maintaining code integrity."
+    },
+    {
+      "path": "src/commands/pull.js",
+      "summary": "This code module handles the logic for a 'pull' command that reads and displays the contents of specified files.",
+      "responsibilities": "This module is responsible for reading file contents, formatting them, and outputting the concatenated results to the console."
+    },
+    {
+      "path": "src/commands/push.js",
+      "summary": "This code module handles enhanced file push operations with version tracking, content preservation, and Prettier integration.",
+      "responsibilities": "This module is responsible for encoding/decoding content, validating content integrity, creating backups, formatting code, and writing files with verification."
+    },
+    {
+      "path": "src/commands/reanalyze.js",
+      "summary": "This code module handles the reanalysis of code files, supporting both concurrent and batch analysis modes.",
+      "responsibilities": "It is responsible for checking cache entries for placeholder content, analyzing files, and updating the cache with the analysis results."
+    },
+    {
+      "path": "src/commands/recache.js",
+      "summary": "This code module handles the 'recache' command by updating the cached directory structure based on current filesystem files.",
+      "responsibilities": "It is responsible for checking existing cache, adding new files, preserving existing entries, and removing deleted files from the cache."
+    },
+    {
+      "path": "src/commands/revert.js",
+      "summary": "This code module provides enhanced version management for files, including reverting to specific versions, listing version history, and cleaning up old versions.",
+      "responsibilities": "It is responsible for handling version-related commands, displaying version history, checking for legacy backups, migrating legacy backups to the version system, and performing version cleanups."
+    },
+    {
+      "path": "src/commands/search.js",
+      "summary": "This code module handles the 'search' command to find a query string in all code files within a specified directory.",
+      "responsibilities": "It is responsible for reading files, searching for the query string, and displaying the search results with file paths and line numbers."
+    },
+    {
+      "path": "src/commands/tree.js",
+      "summary": "This code module handles the 'tree' command by checking for a cached directory structure and displaying it in Markdown format if available.",
+      "responsibilities": "It is responsible for checking the cache, formatting the cached data into Markdown, and providing user feedback through console logs."
+    },
+    {
+      "path": "src/main.js",
+      "summary": "This code defines a command-line interface for managing code files and dependencies using yargs.",
+      "responsibilities": "It is responsible for handling various commands related to file operations, dependency management, and server functionality."
+    },
+    {
+      "path": "src/mcp-server.js",
+      "summary": "This code implements an enhanced MCP-compliant server for Prolix code analysis and manipulation.",
+      "responsibilities": "The code is responsible for handling various code manipulation tasks and managing the working directory."
+    },
+    {
+      "path": "src/server.js",
+      "summary": "This code defines an Express server that provides various tools for file and directory operations, including setting directories, listing contents, editing code, and managing dependencies.",
+      "responsibilities": "This module is responsible for handling tool execution requests, managing server middleware, and providing endpoints for tool discovery and execution."
+    },
+    {
+      "path": "src/utils/cache.js",
+      "summary": "This code module manages reading and writing a cache file in a specified directory.",
+      "responsibilities": "It is responsible for handling the cache file operations, including reading from and writing to the .cached_structure.json file."
+    },
+    {
+      "path": "src/utils/config.js",
+      "summary": "This code module manages the configuration file for a project, ensuring its existence and loading its contents.",
+      "responsibilities": "It is responsible for creating a default configuration file if it does not exist and loading the configuration data from the file."
+    },
+    {
+      "path": "src/utils/file-scanner.js",
+      "summary": "This code module recursively finds all files in a directory while respecting .gitignore rules.",
+      "responsibilities": "It is responsible for scanning directories and filtering out ignored files according to .gitignore specifications."
+    },
+    {
+      "path": "src/utils/file-scanner.orig.js",
+      "summary": "This code module recursively finds all files in a directory while respecting .gitignore rules.",
+      "responsibilities": "It is responsible for scanning directories, filtering out ignored files, and returning a list of relative file paths."
+    },
+    {
+      "path": "src/utils/llm.js",
+      "summary": "This code module analyzes code snippets and projects using an LLM API to generate summaries and responsibilities.",
+      "responsibilities": "It is responsible for configuring the LLM client, validating responses, and handling retries for both single file and batch analysis."
+    },
+    {
+      "path": "src/utils/llm.orig.js",
+      "summary": "This code module provides functions to analyze code snippets and entire projects using an OpenAI client.",
+      "responsibilities": "It is responsible for configuring the OpenAI client, sending code analysis requests, and processing responses."
+    },
+    {
+      "path": "src/utils/security.js",
+      "summary": "This code module checks if the server has write permissions in a specified directory.",
+      "responsibilities": "It is responsible for verifying write access by attempting to create and delete a test file in the given directory."
+    },
+    {
+      "path": "src/utils/version-manager.js",
+      "summary": "This code module provides version management for files within a project, tracking changes and storing versioned files with metadata.",
+      "responsibilities": "This module is responsible for creating, listing, retrieving, restoring, and cleaning up file versions, as well as managing version metadata."
+    }
+  ]
+}
